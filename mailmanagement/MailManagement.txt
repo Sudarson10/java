@@ -1,0 +1,18 @@
+Mail Management System
+
+1. Store module:
+Mail has Sender, Receiver, Subject, Content, Tag
+
+2. Delete module:
+
+3. Tag module:
+User can add tags to mails.
+
+4. Stats module:
+It shows the count of mail, groups of tags, recent N mails.
+
+5. Spam module:
+We need to tag spam based on the dictionary of words.
+
+6. Search:
+We need to search based on the query.
